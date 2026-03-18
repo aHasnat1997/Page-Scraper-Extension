@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Page Scraper",
+  "version": "1.0.0",
+  "description": "Scrape product info from e-commerce and service pages. Export as JSON or CSV.",
+  "permissions": ["scripting", "activeTab", "storage", "clipboard-write"],
+  "host_permissions": ["<all_urls>"],
+  "icons": {
+    "16": "public/extension-logo.png",
+    "32": "public/extension-logo.png",
+    "48": "public/extension-logo.png",
+    "128": "public/extension-logo.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Page Scraper",
+    "default_icon": {
+      "16": "public/extension-logo.png",
+      "32": "public/extension-logo.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

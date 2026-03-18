@@ -1,0 +1,17 @@
+{
+  "name": "page-scraper-extension",
+  "version": "1.0.0",
+  "description": "Browser extension to scrape product data from pages",
+  "scripts": {
+    "build": "tsc && bun scripts/bundle.js",
+    "bundle": "bun scripts/bundle.js",
+    "watch": "tsc --watch",
+    "dev": "bun scripts/bundle.js && echo '✓ Build complete! Load dist/ folder in chrome://extensions/'",
+    "zip": "bun scripts/create-zip.js"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "typescript": "^5.3.3",
+    "esbuild": "^0.20.1"
+  }
+}
